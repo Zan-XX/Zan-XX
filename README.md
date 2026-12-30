@@ -4,6 +4,12 @@ I make games at **[ZHGames](https://zhgames.net)**, where my game Frizbeeness li
 
 [ZHGames](https://zhgames.net) · [LinkedIn](https://www.linkedin.com/in/profileofzayn)
 
+## Games
+
+**[Frizbeeness](https://zhgames.net/frizbeeness)**: an arena game where you throw frisbees at targets while dodging enemies, alone or two against two. It's written in Java with libGDX and runs on Windows, macOS and Linux. On Linux it installs from my own Flatpak repo. It has a free demo, and the full game adds online play, tournaments and ZHGames accounts.
+
+<a href="https://zhgames.net/frizbeeness"><img src="https://zhgames.net/static/images/frizbeeness/screenshots/twoplayer.png" alt="Frizbeeness two-player match" width="600"></a>
+
 ## Projects
 
 - **[PAGOE](https://github.com/Zan-XX/PAGOE)** (Place Against the Greater Oppression and Exclusion): my biggest project, and still a work in progress. It's meant to be an international philosophical think tank built on AGOE (Against the Greater Oppression and Exclusion), a philosophy I created. People will discuss political, social and personal problems anonymously and work out solutions together. It's built with Flask and MySQL. So far, accounts, email verification through AWS SES, and a notes page for citing sources are working.
@@ -14,4 +20,4 @@ I make games at **[ZHGames](https://zhgames.net)**, where my game Frizbeeness li
 
 ## Tools I use
 
-Linux (Alpine, Gentoo) · Shell · PHP · Python · C++ · C# / Unity · rclone / S3 · OpenRC / systemd
+Linux (Alpine, Gentoo) · Shell · PHP · Python · C++ · Java / libGDX · C# / Unity · Flatpak · rclone / S3 · OpenRC / systemd
