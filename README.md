@@ -6,7 +6,7 @@ I make games at **[ZHGames](https://zhgames.net)**, where my game Frizbeeness li
 
 ## Games
 
-**[Frizbeeness](https://zhgames.net/frizbeeness)**: an arena game where you throw frisbees at targets while dodging enemies, alone or two against two. It's written in Java with libGDX and runs on Windows, macOS and Linux. On Linux it installs from my own Flatpak repo. It has a free demo, and the full game adds online play, tournaments and ZHGames accounts.
+**[Frizbeeness](https://zhgames.net/frizbeeness)**: an arena game where you throw frisbees at targets while dodging enemies, in single-player levels or team matches against a friend. It's written in Java with libGDX and runs on Windows, macOS and Linux. On Linux it installs from my own Flatpak repo. It has a free demo, and the full game adds online play, tournaments and ZHGames accounts.
 
 <a href="https://zhgames.net/frizbeeness"><img src="https://zhgames.net/static/images/frizbeeness/screenshots/twoplayer.png" alt="Frizbeeness two-player match" width="600"></a>
 
